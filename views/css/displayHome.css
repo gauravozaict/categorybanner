@@ -1,0 +1,74 @@
+.carouselbanner-wrapper {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    max-height: 400px;
+    margin-bottom: 20px;
+}
+
+.carouselbanner-slides {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.carouselbanner-slide {
+    min-width: 100%;
+    position: relative;
+    text-align: center;
+}
+
+.carouselbanner-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.carouselbanner-content {
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #fff;
+    background: rgba(0,0,0,0.4);
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 80%;
+}
+
+.carouselbanner-title {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.carouselbanner-description {
+    font-size: 1.1em;
+    margin-bottom: 15px;
+}
+
+.carouselbanner-cta {
+    display: inline-block;
+    background: #ff6600;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.carouselbanner-controls {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    transform: translateY(-50%);
+}
+
+.carouselbanner-controls button {
+    background: rgba(0,0,0,0.5);
+    color: #fff;
+    border: none;
+    font-size: 2em;
+    cursor: pointer;
+    padding: 0 15px;
+    border-radius: 5px;
+}
