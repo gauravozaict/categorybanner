@@ -63,7 +63,7 @@ class CarouselBanner extends Module{
 
         return parent::install()
             && $this->registerHook('displayTop')
-            && $this->registerHook('displayHeader');
+            && $this->registerHook('displayHome');
     }
 
     public function uninstall()
@@ -419,7 +419,7 @@ class CarouselBanner extends Module{
         return $slidesByBanner;
     }
 
-    public function hookDisplayHeader()
+    public function hookDisplayHome()
     {
         $this->context->controller->registerStylesheet(
             'carouselbanner-css',
